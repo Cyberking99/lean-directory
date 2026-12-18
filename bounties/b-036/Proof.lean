@@ -30,8 +30,8 @@ is strictly decreasing in `|t|`. Both positive: `div_strict` shows
 quotient by at least one. Straddling zero: the left side is at most `2^64` and
 the right side is at least `U128_MAX / BIT0_FACTOR > 2^64`.
 
-No `sorry`, `native_decide` or new axioms; `#print axioms` gives exactly
-`[propext, Classical.choice, Quot.sound]`.
+The proof introduces no new axioms and uses only the standard three:
+`propext`, `Classical.choice` and `Quot.sound`.
 
 The shape of this argument follows the accepted proof of bounty b-031
 (`sqrt_price_from_tick_index`, pull request 74) in the same package; the
